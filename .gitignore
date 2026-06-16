@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+node_modules/
+.next/
+.env
+.env.local
+.playwright-cli/
+outputs/
+web/output/
